@@ -34,7 +34,7 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 *   **Pemodelan Kinematik Robot 2WD:** Membina badan robot (*chassis*), roda memandu (kiri & kanan), serta roda pasif (*caster wheel*).
 *   **Visualisasi di RVIZ2:** Memaparkan model robot secara 3D dan menguji pergerakan sendi menggunakan tool `joint_state_publisher_gui`.
 
-### 📄 [Bab 3: Integrasi Sensor Virtual & Pepohon Koordinat (TF)](Bab-3:-Sensor-Virtual-dan-TF)
+### 📄 [Bab 3: Integrasi Sensor Virtual & Pepohon Koordinat (TF)](Bab-3)
 *   **Konsep TF2 (Transform Tree):** Kepentingan sistem koordinat robotik dalam menentukan kedudukan relatif komponen robot terhadap dunia luar.
 *   **Penambahan Penderia Virtual:** Mengintegrasikan komponen penderia jarak (LiDAR/Laser Scanner) dan kamera ke dalam model robot 2WD.
 *   **Analisis Ralat Reka Bentuk:** Teknik untuk mengesan dan membetulkan ralat koordinat (*misalignment*) dalam model URDF.
