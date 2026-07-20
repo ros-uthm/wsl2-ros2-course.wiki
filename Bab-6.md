@@ -1,4 +1,4 @@
-📑 Bab 6: Navigasi Autonomi Pintar (Nav2 Stack)
+Navigasi Autonomi Pintar (Nav2 Stack)
 ===============================================
 
 **Objektif:** Memahami seni bina utama tindanan Nav2, mengkonfigurasi algoritma lokalisasi AMCL, dan melaksanakan pemanduan autonomi yang mengelak halangan secara langsung melalui fungsi matlamat di RVIZ2.
