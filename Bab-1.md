@@ -179,15 +179,11 @@ Untuk memudahkan proses penulisan kod URDF, Xacro, dan skrip ROS2, kita akan men
 
 Setelah VSCode anda terhubung ke persekitaran `WSL: Ubuntu-24.04`, anda perlu memasang beberapa *extensions* penting. Buka bahagian **Extensions** (`Ctrl + Shift + X`) dan pastikan anda memasangnya di bawah bahagian **"Install in WSL: Ubuntu-24.04"**.
 
-#### 1\. ROS (oleh Microsoft)
+#### 1\. ROS2 (oleh *Toby* atau *Common Robotics Tools*)
 
--   **Fungsi:** Ini adalah *extension* teras untuk pembangunan ROS2. Ia menyediakan fungsi *automatic status bar* yang menunjukkan edaran ROS semasa (Jazzy Jalisco), pengesanan ralat kod, serta kebolehan untuk memulakan (*launch*) fail ROS dan memantau topik terus dari VSCode.
+-   **Fungsi:** Ini adalah pengganti utama kepada extension Microsoft lama yang telah ditamatkan. Ia direka khusus untuk menyokong ekosistem ROS2 moden. Extension ini membantu mengesan distro aktif (ROS2 Jazzy), menguruskan *autocompletion* untuk arahan CLI ROS2, memberikan sokongan pada fail *launch* Python, serta memudahkan proses memantau topik terus dalam IDE.
 
--   **Cara Tetapan:**
-
-    1.  Cari `ROS` dan klik **Install**.
-
-    2.  Jika *extension* meminta anda memilih direktori ROS, sistem akan mengesan `/opt/ros/jazzy` secara automatik jika anda telah melakukan *source* pada `.bashrc`.
+-   **Cara Tetapan:** Cari `ROS2` pada ruangan carian dan pilih extension yang mempunyai penilaian komuniti terbaik untuk ROS2, kemudian klik **Install**.
 
 #### 2\. C/C++ (oleh Microsoft) & Pylance (oleh Microsoft)
 
@@ -215,9 +211,13 @@ Setelah VSCode anda terhubung ke persekitaran `WSL: Ubuntu-24.04`, anda perlu me
 
     4.  Masukkan **Item**: `*.xacro` dan **Value**: `xml`. Fail Xacro anda kini akan diwarnakan dengan betul secara automatik!
 
-#### 4\. CMake Tools (oleh Microsoft)
+#### 4\. CMake Tools (oleh Microsoft) & Colcon Tasks (oleh *bradanlane*)
 
--   **Fungsi:** Sangat penting sekiranya anda membina pakej ROS2 berasaskan C++ yang menggunakan sistem pembinaan `CMakeLists.txt`. Ia membantu VSCode memahami *dependencies* fail pengepala (headers) ROS2.
+-   **Fungsi:**
+
+    -   **CMake Tools:** Membantu VSCode memahami *dependencies* pakej robotik berasaskan C++ yang menggunakan sistem pembinaan `CMakeLists.txt`.
+
+    -   **Colcon Tasks:** Membolehkan anda menjalankan proses kompilasi `colcon build` terus daripada *Task Runner* VSCode tanpa perlu menaipnya secara manual di terminal setiap masa.
 
 ### 🛠️ Tip Penggunaan Terminal ROS2 di Dalam VSCode
 
