@@ -7,35 +7,12 @@ Simulasi Fizik dalam Dunia Gazebo
 
 Sebelum memulakan amali simulasi, pembangun ROS2 perlu memahami perbezaan fungsi antara dua alatan utama ini:
 
-| **Ciri** | **RVIZ2 (Alat Visualisasi Data)** | **Gazebo (Simulator Dunia Fizik Nyata)** |
-| --- | --- | --- |
-| **Fungsi Utama** |
+| Aspek             | RVIZ2 (Alat Visualisasi Data)                                                                 | Gazebo (Simulator Dunia Fizik Nyata)                                                                 |
+|-------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| Fungsi Utama      | Memaparkan data yang dilihat dan difahami oleh robot (peta, laser scan, imej kamera).         | Mensimulasikan dunia nyata virtual termasuk impak graviti, geseran permukaan, dan pelanggaran objek. |
+| Interaksi Fizik   | Tiada pengiraan fizik. Robot tidak akan jatuh jika diletakkan di awang-awangan.               | Mempunyai enjin fizik (seperti ODE). Robot boleh terbalik, menggelongsor, atau melanggar dinding.    |
+| Penggunaan        | Digunakan untuk memeriksa sama ada algoritma navigasi atau sensor berfungsi dengan betul.     | Digunakan untuk menguji tindak balas robot dalam persekitaran maya sebelum turun ke perkakasan sebenar. |
 
-Memaparkan data yang dilihat dan difahami oleh robot (peta, laser scan, imej kamera).
-
- |
-
-Mensimulasikan dunia nyata secara virtual, termasuk impak graviti, geseran permukaan, dan pelanggaran objek.
-
- |
-| **Interaksi Fizik** |
-
-Tiada pengiraan fizik. Robot tidak akan jatuh jika diletakkan di awang-awangan.
-
- |
-
-Mempunyai enjin fizik (seperti ODE). Robot boleh terbalik, menggelongsor, atau melanggar dinding.
-
- |
-| **Penggunaan** |
-
-Digunakan untuk memeriksa sama ada algoritma navigasi atau sensor berfungsi dengan betul.
-
- |
-
-Digunakan untuk menguji tindak balas robot dalam persekitaran maya sebelum turun ke perkakasan sebenar.
-
- |
 
 4.2 Pemasangan Plugin Gazebo ROS (Differential Drive)
 -----------------------------------------------------
