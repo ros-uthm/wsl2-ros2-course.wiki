@@ -45,6 +45,100 @@ xeyes
 ros2 --help
 ```
 
+### C. Langkah Pemasangan WSL2 & Ubuntu 24.04 LTS
+Sebelum memulakan pemasangan, pastikan fungsi **Virtualization (VT-x)** telah diaktifkan di dalam BIOS laptop anda dan anda menggunakan **Windows 11**.
+
+1.  **Aktifkan Ciri Windows Features (Jika belum diaktifkan):**
+    Buka *PowerShell* sebagai Administrator pada Windows, dan jalankan arahan berikut untuk mengaktifkan fungsi WSL dan Virtual Machine:
+    ```
+    dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+    dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+    ```
+    *Sila mulakan semula (restart) laptop anda selepas proses ini selesai.*
+
+2.  **Pasang Ubuntu 24.04 LTS Menggunakan Terminal:**
+    Buka *Command Prompt* atau *PowerShell* (biasa), kemudian taip arahan berikut untuk melihat senarai pengedaran (distro) Linux yang tersedia:
+
+    ```
+    wsl --list --online
+    ```
+
+    Pasang versi Ubuntu 24.04 secara spesifik dengan arahan ini:
+    ```
+    wsl --install -d Ubuntu-24.04
+    ```
+    *Tunggu sehingga tetingkap terminal Linux hitam muncul. Anda akan diminta untuk memasukkan **Username** dan **Password** baharu untuk persekitaran Ubuntu anda.*
+
+3.  **Kemas Kini Rangkaian Ubuntu:**
+    Di dalam terminal Ubuntu yang baharu, pastikan semua repositori sistem dikemas kini ke versi terkini sebelum memasang ROS2:
+
+    ```
+    sudo apt update && sudo apt upgrade -y
+    ```
+
+### D. Langkah Pemasangan ROS2 Jazzy Jalisco
+
+Pemasangan ROS2 Jazzy memerlukan tetapan repositori rasmi Open Robotics pada Ubuntu 24.04. Ikuti langkah-langkah di bawah:
+
+1.  **Tetapkan Lokal (Locale) Sistem:**
+
+    Pastikan sistem Linux anda menyokong pengekodan UTF-8 untuk mengelakkan ralat komunikasi aksara pada ROS2:
+
+    ```
+    sudo apt update && sudo apt install locales
+    sudo locale-gen en_US en_US.UTF-8
+    sudo update-locale lc_all=en_US.UTF-8 lang=en_US.UTF-8
+    export LANG=en_US.UTF-8
+    ```
+
+2.  **Masukkan Repositori Rasmi ROS2 (APT Repository):**
+
+    Anda perlu menambah kunci keselamatan (GPG key) dan pautan repositori ROS2 ke dalam sistem pengurusan pakej Ubuntu:
+
+    ```
+    # 1. Pasang alat keperluan asas
+    sudo apt install software-properties-common-y
+    sudo add-apt-repository universe
+
+    # 2. Tambah kunci GPG ROS2
+    sudo apt update && sudo apt install curl -y
+    sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+
+    # 3. Tambah repositori ke senarai sumber sistem
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.distro-info/ros2.list > /dev/null
+    ```
+
+3.  **Pasang Pakej Penuh ROS2 Jazzy Desktop (Disyorkan):** Lakukan kemas kini senarai pakej sekali lagi, kemudian pasang versi **Desktop** yang merangkumi semua alat visualisasi penting seperti RVIZ2:
+
+    ```
+    sudo apt update
+    sudo apt upgrade -y
+    sudo apt install ros-jazzy-desktop -y
+    ```
+
+4.  **Pasang Alat Kompilasi & Pembangunan (Colcon & Pakej Tambahan):** Untuk membolehkan peserta membina fail workspace dan mengurus projek robotik mereka nanti, pasang alat `colcon` serta compiler penting:
+
+    ```
+    sudo apt install python3-colcon-common-extensions python3-rosdep ros-jazzy-rmw-cyclonedds-cpp -y
+    ```
+
+5.  **Pengaktifan Automatik Persekitaran ROS2 (Environment Setup):**
+
+    Bagi mengelakkan peserta terpaksa mengaktifkan ROS2 secara manual setiap kali terminal dibuka, masukkan arahan *source* terus ke dalam fail `.bashrc`:
+
+    ```
+    echo "source /opt/ros/jazzy/setup.bash" >> ~/.bashrc
+    source ~/.bashrc
+    ```
+
+### E. Pengesahan Pemasangan Sukses
+Minta peserta membuka terminal WSL2 yang baharu dan taip arahan ini untuk memastikan persekitaran ROS2 Jazzy telah sedia digunakan:
+```
+printenv | grep ROS
+```
+Jika output memaparkan `ROS_DISTRO=jazzy` dan `ROS_VERSION=2`, bermakna laptop anda sudah sedia untuk peringkat amali seterusnya!
+
+
 1.3 Struktur Ruang Kerja (Workspace) & Kompilasi
 ------------------------------------------------
 
