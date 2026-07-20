@@ -12,9 +12,9 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 | Masa | Aktiviti Hari 1 (27 Julai 2026) | Aktiviti Hari 2 (28 Julai 2026) |
 | :--- | :--- | :--- |
 | **08:30 - 10:30** | [Bab 1: Ekosistem ROS2 Jazzy & WSL2](#-bab-1-pengenalan-kepada-ekosistem-ros2-jazzy--wsl2) | [Bab 4: Simulasi Fizik & Gazebo](#-bab-4-simulasi-fizik-dalam-dunia-gazebo) |
-| **10:30 - 11:00** | ☕ *Rehat / Pagi* | ☕ *Rehat / Pagi* |
+| **10:30 - 11:00** | ☕ *Rehat* | ☕ *Rehat* |
 | **11:00 - 13:00** | [Bab 2: Pemodelan Robot Visual (URDF)](#-bab-2-pemodelan-robot-visual-urdf--xacro) | [Bab 5: Pemetaan Digital Ruang (SLAM)](#-bab-5-pemetaan-digital-ruang-slam) |
-| **13:00 - 14:30** | 🍱 *Rehat / Makan Tengah Hari* | 🍱 *Rehat / Makan Tengah Hari* |
+| **13:00 - 14:30** | 🍱 *Rehat* | 🍱 *Rehat* |
 | **14:30 - 16:30** | [Bab 3: Sensor Virtual & Pepohon Koordinat (TF)](#-bab-3-integrasi-sensor-virtual--pepohon-koordinat-tf) | [Bab 6: Navigasi Autonomi Pintar (Nav2)](#-bab-6-navigasi-autonomi-pintar-nav2-stack) |
 | **16:30** | 🏁 Tamat Hari 1 | 🏆 Tamat Kursus & Bersurai |
 
