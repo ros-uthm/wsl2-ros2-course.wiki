@@ -7,7 +7,7 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 ---
 
 ## 📅 Jadual Perjalanan & Tentatif Kursus
-*Tempat: Makmal IoT, Blok G1 (Had 15 Peserta)*[cite: 1]
+*Tempat: Makmal IoT, Blok G1 (Had 15 Peserta)*
 
 | Masa | Aktiviti Hari 1 (27 Julai 2026) | Aktiviti Hari 2 (28 Julai 2026) |
 | :--- | :--- | :--- |
@@ -36,12 +36,12 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 
 ### 📄 [Bab 3: Integrasi Sensor Virtual & Pepohon Koordinat (TF)](Bab-3:-Sensor-Virtual-dan-TF)
 *   **Konsep TF2 (Transform Tree):** Kepentingan sistem koordinat robotik dalam menentukan kedudukan relatif komponen robot terhadap dunia luar.
-*   **Penambahan Penderia Virtual:** Mengintegrasikan komponen penderia jarak (Lidar / Laser Scanner) dan Kamera ke atas model robot 2WD.
+*   **Penambahan Penderia Virtual:** Mengintegrasikan komponen penderia jarak (LiDAR/Laser Scanner) dan kamera ke dalam model robot 2WD.
 *   **Analisis Ralat Reka Bentuk:** Teknik untuk mengesan dan membetulkan ralat koordinat (*misalignment*) dalam model URDF.
 
 ### 📄 [Bab 4: Simulasi Fizik dalam Dunia Gazebo](Bab-4:-Simulasi-Gazebo)
 *   **Pengenalan Simulator Gazebo:** Memahami perbezaan antara RVIZ2 (visualisasi data) dan Gazebo (simulator dunia fizik nyata).
-*   **Pemasangan Plugin Gazebo ROS:** Menambah plugin *Differential Drive* untuk menterjemah data pergerakan (`geometry_msgs/Twist`) kepada putaran roda robot.
+*   **Pemasangan Plugin Gazebo ROS:** Menambah plugin *Differential Drive* untuk menerjemah data pergerakan (`geometry_msgs/Twist`) kepada putaran roda robot.
 *   **Pemanduan Manual Robot:** Mengawal robot dalam ruang simulasi Gazebo menggunakan papan kekunci laptop (`teleop_twist_keyboard`).
 *   **Maklum Balas Sensor:** Membaca dan memaparkan data imbasan laser (Lidar) yang dihasilkan di dunia Gazebo dalam RVIZ2 secara masa nyata.
 
@@ -53,12 +53,12 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 
 ### 📄 [Bab 6: Navigasi Autonomi Pintar (Nav2 Stack)](Bab-6:-Navigasi-Nav2)
 *   **Pengenalan Nav2:** Memahami komponen utama navigasi seperti *Costmaps* (Global & Local), *Planners* (perancangan laluan), dan *Controllers* (pengelakan halangan).
-*   **Lokalisasi Robot (AMCL):** Menggunakan algoritma *Adaptive Monte Carlo Localization* untuk membantu robot mengenal pasti kedudukannya di dalam peta.
+*   **Lokalisasi Robot (AMCL):** Menggunakan algoritma *Adaptive Monte Carlo Localization* untuk membantu robot mengenal pasti kedudukannya pada peta.
 *   **Navigasi Autonomi Guna RVIZ2:** Menggunakan fungsi *2WD Goal Pose* untuk menghantar robot ke destinasi pilihan secara automatik, selamat dan bijak mengelak halangan.
 
 ---
 
 ## 🚨 Keperluan Perkakasan & Persediaan Penting
-Sebelum memulakan modul amali, sila pastikan anda telah menyediakan perkakasan berikut[cite: 1]:
+Sebelum memulakan modul amali, sila pastikan anda telah menyediakan perkakasan berikut:
 1.  **Laptop Sendiri:** Spesifikasi minimum RAM 8 GB (disyorkan 16 GB), fungsi *Virtualization* (VT-x) telah diaktifkan di BIOS, dengan OS Windows 11.
 2.  **Tetikus (Mouse):** ⚠️ **Sangat Penting!** Anda memerlukan fizikal tetikus untuk mengawal pandangan 3D (pan, orbit, zoom) di dalam Gazebo dan RVIZ2 secara lancar.
