@@ -22,7 +22,7 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 
 ## 🗂️ Kandungan Silabus Modul
 
-### 📄 [Bab 1: Pengenalan kepada Ekosistem ROS2 Jazzy & WSL2](Bab-1:-Ekosistem-ROS2-dan-WSL2)
+### 📄 [Bab 1: Pengenalan kepada Ekosistem ROS2 Jazzy & WSL2](Bab-1)
 *   **Pengenalan ROS2 Jazzy Jalisco:** Memahami evolusi daripada ROS1 kepada ROS2, seni bina mikroperisian (*middleware* DDS), dan kelebihan versi Jazzy dalam industri.
 *   **Pengoptimuman WSL2 untuk Robotik:** Konfigurasi sistem grafik (GUI) antara Ubuntu 24.04 dan Windows menggunakan WSLg/X-Server.
 *   **Struktur Ruang Kerja (Workspace):** Cara mencipta, mengurus, dan mengkompilasi pakej ROS2 menggunakan alat `colcon`.
