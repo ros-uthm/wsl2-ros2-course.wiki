@@ -58,7 +58,3 @@ Sistem robotik autonomi ialah nadi kepada industri masa depan (IR4.0), namun kek
 
 ---
 
-## 🚨 Keperluan Perkakasan & Persediaan Penting
-Sebelum memulakan modul amali, sila pastikan anda telah menyediakan perkakasan berikut:
-1.  **Laptop Sendiri:** Spesifikasi minimum RAM 8 GB (disyorkan 16 GB), fungsi *Virtualization* (VT-x) telah diaktifkan di BIOS, dengan OS Windows 11.
-2.  **Tetikus (Mouse):** ⚠️ **Sangat Penting!** Anda memerlukan fizikal tetikus untuk mengawal pandangan 3D (pan, orbit, zoom) di dalam Gazebo dan RVIZ2 secara lancar.
