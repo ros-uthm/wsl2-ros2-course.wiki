@@ -181,16 +181,18 @@ source install/setup.bash
 1.4 Komunikasi Asas ROS2 (CLI Tools)
 ------------------------------------
 
-Komunikasi di dalam rangkaian ROS2 adalah berasaskan konsep modulariti dan rangkaian teragih.
+Komunikasi dalam rangkaian ROS2 berasaskan konsep modulariti dan rangkaian teragih (distributed networks).
 
 ### A. Konsep Asas Elemen ROS2
 
 -   **Nodes:** Unit pemprosesan (seumpama program mini atau ejen) yang melakukan tugas khusus (contoh: satu node membaca data Lidar, satu node lagi mengawal motor roda).
 
--   **Topics:** Saluran paip maklumat digital bertindak berasaskan model *Publisher-Subscriber* (Penerbit-Pengguna). Node Penerbit akan menghantar data ke topik, manakala Node Pengguna akan mendengar data daripada topik tersebut.
+-   **Topics:** Saluran paip maklumat digital bertindak berasaskan model *Publisher-Subscriber* (Penerbit-Pelanggan). Node Penerbit akan menghantar data ke topik, manakala Node Pelanggan akan mendengar data daripada topik tersebut.
 
-```
-[Node Penerbit] --(Menerbitkan Mesej)--> /nama_topik --(Mendengar Mesej)--> [Node Pengguna]
+```mermaid
+flowchart LR
+    A[Node Penerbit] -- Menerbitkan Mesej --> B(/nama_topik)
+    B -- Melanggan Mesej --> C[Node Pengguna]
 ```
 
 ### B. Amali Menggunakan Arahan CLI Terminal
