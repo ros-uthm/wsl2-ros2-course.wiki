@@ -10,17 +10,17 @@ Ekosistem **ROS (Robot Operating System)** telah melalui fasa evolusi yang besar
 
 ### A. Evolusi ROS1 kepada ROS2
 
--   **ROS1 (Kekurangan Master Node):** ROS1 bergantung sepenuhnya kepada satu pusat kawalan tunggal yang dipanggil `roscore` (*Master node*). Jika `roscore` tergendala atau lumpuh, keseluruhan jaringan komunikasi robot akan terputus. ROS1 juga tidak direka untuk rangkaian wayarles yang tidak stabil atau sistem multi-robot.
+-   **ROS1 (Kekurangan Master Node):** ROS1 bergantung sepenuhnya pada satu pusat kawalan tunggal yang dipanggil `roscore` (*Master Node*). Jika `roscore` tergendala atau lumpuh, keseluruhan jaringan komunikasi robot akan terputus. ROS1 juga tidak direka untuk rangkaian wayarles yang tidak stabil atau sistem multi-robot.
 
--   **ROS2 (Seni Bina Teragih DDS):** ROS2 menyingkirkan *Master node*. Komunikasi antara komponen robot dilakukan secara terus (*peer-to-peer*) menggunakan standard industri global yang dipanggil **DDS (Data Distribution Service)** sebagai lapisan *middleware*. Ini memastikan sistem lebih selamat, pantas, mempunyai kependaman rendah (*low latency*), dan kalis kegagalan tunggal.
+-   **ROS2 (Seni Bina Teragih DDS):** ROS2 menyingkirkan *Master node*. Komunikasi antara komponen robot dilakukan secara terus-menerus (*peer-to-peer*) menggunakan standard industri global yang dipanggil **DDS (Data Distribution Service)** sebagai lapisan *middleware*. Ini memastikan sistem lebih selamat, pantas, mempunyai kependaman rendah (*low latency*), dan kalis terhadap kegagalan tunggal (single-failure-proof).
 
 ### B. Versi ROS2 Jazzy Jalisco
 
--   **Jazzy Jalisco** ialah versi *Long Term Support* (LTS) terbaru ROS2 yang dikeluarkan pada tahun 2024.
+-   **Jazzy Jalisco** ialah versi *Long Term Support* (LTS) ROS2 yang dikeluarkan pada tahun 2024.
 
--   Ditetapkan secara rasmi untuk berjalan di atas sistem operasi **Ubuntu 24.04 LTS (Noble Numbat)**.
+-   Ditetapkan secara rasmi untuk berjalan pada sistem operasi **Ubuntu 24.04 LTS (Noble Numbat)**.
 
--   Membawa peningkatan prestasi pengurusan memori, kestabilan pemandu simulasi Gazebo, dan sokongan penuh pemetaan/navigasi terkini industri robotik.
+-   Membawa peningkatan prestasi pengurusan memori, kestabilan pemandu simulasi Gazebo, serta sokongan penuh untuk pemetaan/navigasi terkini dalam industri robotik.
 
 1.2 Pengoptimuman WSL2 untuk Robotik
 ------------------------------------
@@ -29,9 +29,9 @@ Bagi mengelakkan kekangan kaedah *dual-boot* yang rumit, kita menggunakan **WSL2
 
 ### A. Mengapa WSL2?
 
--   **Akses Pantas:** Peserta boleh mengekalkan persekitaran kerja Windows mereka tetapi masih mempunyai akses penuh terminal Linux berprestasi tinggi.
+-   **Akses Pantas:** Anda boleh mengekalkan persekitaran kerja Windows tetapi masih mempunyai akses penuh terminal Linux berprestasi tinggi.
 
--   **Sistem Grafik WSLg:** Versi WSL2 terkini menyertakan **WSLg** (Windows Subsystem for Linux GUI). Ciri ini membolehkan paparan aplikasi X-Server / grafik Linux dipaparkan terus ke desktop Windows secara automatik tanpa memerlukan perisian pihak ketiga. Ini penting untuk memaparkan alat 3D robotik seperti RVIZ2 dan Gazebo.
+-   **Sistem Grafik WSLg:** Versi WSL2 terkini menyertakan **WSLg** (Windows Subsystem for Linux GUI). Ciri ini membolehkan paparan aplikasi X-Server/grafik Linux dipaparkan terus ke desktop Windows secara automatik tanpa memerlukan perisian pihak ketiga. Ini penting untuk memaparkan alat robotik 3D seperti RVIZ2 (untuk melihat data robot secara grafik) dan Gazebo.
 
 ### B. Semakan Grafik & ROS2 di Terminal WSL2
 
@@ -158,7 +158,7 @@ Apabila sesuatu workspace (contoh: `ros2_ws`) dikompilasi, sistem akan menjana 4
 
 ### B. Amali Mencipta & Membina Workspace
 
-Ikuti langkah terminal ini untuk menyediakan ruang kerja kursus anda:
+Ikuti langkah terminal ini untuk menyediakan ruang kerja kursus (course workspace) anda:
 
 ```
 # 1. Cipta folder workspace dan sub-folder src
@@ -288,13 +288,13 @@ Setelah VSCode anda terhubung ke persekitaran `WSL: Ubuntu-24.04`, anda perlu me
 
 #### 1\. ROS2 (oleh *Toby* atau *Common Robotics Tools*)
 
--   **Fungsi:** Ini adalah pengganti utama kepada extension Microsoft lama yang telah ditamatkan. Ia direka khusus untuk menyokong ekosistem ROS2 moden. Extension ini membantu mengesan distro aktif (ROS2 Jazzy), menguruskan *autocompletion* untuk arahan CLI ROS2, memberikan sokongan pada fail *launch* Python, serta memudahkan proses memantau topik terus dalam IDE.
+-   **Fungsi:** Ini adalah pengganti utama kepada extension Microsoft lama yang telah ditamatkan. Ia direka khusus untuk menyokong ekosistem ROS2 moden. Extension ini membantu mengesan distro aktif (ROS2 Jazzy), menguruskan *autocompletion* untuk arahan CLI ROS2, memberikan sokongan untuk fail *launch* Python, serta memudahkan proses memantau topik secara terus dalam IDE.
 
 -   **Cara Tetapan:** Cari `ROS2` pada ruangan carian dan pilih extension yang mempunyai penilaian komuniti terbaik untuk ROS2, kemudian klik **Install**.
 
 #### 2\. C/C++ (oleh Microsoft) & Pylance (oleh Microsoft)
 
--   **Fungsi:** ROS2 menyokong penuh penulisan kod berasaskan C++ (`rclcpp`) dan Python (`rclpy`). Dua *extension* ini menyediakan fungsi *Auto-Completion*, *Code Navigation* (Go to Definition), dan semakan ralat taip (*syntax checking*) semasa anda menulis skrip *nodes*.
+-   **Fungsi:** ROS2 menyokong sepenuhnya penulisan kod berasaskan C++ (`rclcpp`) dan Python (`rclpy`). Dua *extension* ini menyediakan fungsi *Auto-Completion*, *Code Navigation* (Go to Definition), dan semakan ralat taip (*syntax checking*) semasa anda menulis skrip *nodes*.
 
 -   **Cara Tetapan:** Cari `C/C++` dan `Pylance` kemudian klik **Install**.
 
@@ -302,7 +302,7 @@ Setelah VSCode anda terhubung ke persekitaran `WSL: Ubuntu-24.04`, anda perlu me
 
 -   **Fungsi:** Fail pemodelan robot seperti URDF dan Xacro ditulis berasaskan format XML[cite: 1, 2].
 
-    -   **XML (Red Hat):** Membantu menyusun kod XML secara kemas (*formatting*) dan menanda tag XML yang rosak atau tidak ditutup.
+    -   **XML (Red Hat):** Membantu menyusun kod XML secara kemas (*formatting*) serta menandakan tag XML yang rosak atau belum ditutup.
 
     -   **URDF:** Memberikan sokongan khas *syntax highlighting* (pewarnaan kod) untuk tag khusus robotik seperti `<link>`, `<joint>`, `<visual>`, dan `<collision>`.
 
