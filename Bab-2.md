@@ -1,18 +1,18 @@
 Pemodelan Robot Visual (URDF & Xacro)
 =====================================
 
-**Objektif:** Mereka bentuk model visual robot 2WD (Two-Wheel Drive) menggunakan format URDF dan makro Xacro, serta memaparkannya secara interaktif di RVIZ2.
+**Objektif:** Merekabentuk model visual robot 2WD (Two-Wheel Drive) menggunakan format URDF dan makro Xacro, serta memaparkannya secara interaktif dalam RVIZ2.
 
 2.1 Konsep Asas URDF & Xacro
 ----------------------------
 
 ### A. Komponen Utama URDF
 
-**URDF (Unified Robot Description Format)** menggunakan struktur pokok (*tree structure*) berasaskan fail XML[cite: 1, 2]. Dua komponen asasnya adalah:
+**URDF (Unified Robot Description Format)** menggunakan struktur pokok (*tree structure*) berasaskan fail XML. Dua komponen asasnya adalah:
 
 -   **Links**: Mewakili struktur tegar robot (chassis, roda, penderia).
 
--   **Joints**: Mewakili sendi atau paksi putaran/pergerakan yang menyambungkan satu *link* (Parent) ke *link* yang lain (Child).
+-   **Joints**: Mewakili sendi atau paksi putaran/pergerakan yang menyambungkan satu *link* (Parent) ke *link* lain (Child).
 
 ### B. Kelebihan Xacro (XML Macros)
 
@@ -160,9 +160,9 @@ Apabila tetingkap RVIZ2 berwarna kelabu gelap muncul di skrin Windows anda (mene
 
 1.  **Fixed Frame**: Di panel kiri bawah bahagian *Global Options*, cari menu `Fixed Frame`. Tukar perkataan `map` kepada `base_link` (kemudian tekan *Enter*).
 
-2.  **Add Robot Model**: Klik butang **`Add`** di bahagian bawah kiri tetingkap. Pilih komponen **`RobotModel`** daripada senarai paparan dan klik **`OK`**. Model badan robot berwarna biru dan roda berwarna hitam akan muncul serta-mamber.
+2.  **Add Robot Model**: Klik butang **`Add`** di bahagian bawah kiri tetingkap. Pilih komponen **`RobotModel`** daripada senarai paparan dan klik **`OK`**. Model badan robot berwarna biru dan roda berwarna hitam akan muncul serta-merta.
 
-3.  **Add TF (Pepohon Rangka)**: Klik butang **`Add`** sekali lagi, pilih komponen **`TF`**, dan klik **`OK`**. Anda kini dapat melihat paksi koordinat X (merah), Y (hijau), dan Z (biru) pada setiap sendi robot.
+3.  **Add TF (Pepohon Rangka)**: Klik butang **`Add`** sekali lagi, pilih komponen **`TF`**, kemudian klik **`OK`**. Anda kini dapat melihat paksi koordinat X (merah), Y (hijau), dan Z (biru) pada setiap sendi robot.
 
 ### Langkah 6: Ujian Pergerakan Putaran Roda
 
