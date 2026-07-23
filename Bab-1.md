@@ -38,7 +38,7 @@ Bagi mengelakkan kekangan kaedah *dual-boot* yang rumit, kita menggunakan **WSL2
 Untuk memastikan grafik berfungsi dengan betul di terminal Ubuntu anda, jalankan arahan berikut:
 
 ```
-# Menguji paparan grafik asas (aplikasi mata bergerak akan keluar jika sukses)
+# Menguji paparan visual asas (aplikasi mata bergerak akan keluar jika berjaya)
 xeyes
 
 # Menyemak pemasangan persekitaran ROS2 Jazzy
@@ -49,11 +49,12 @@ ros2 --help
 Sebelum memulakan pemasangan, pastikan fungsi **Virtualization (VT-x)** telah diaktifkan di dalam BIOS laptop anda dan anda menggunakan **Windows 11**.
 
 1.  **Aktifkan Ciri Windows Features (Jika belum diaktifkan):**
-    Buka *PowerShell* sebagai Administrator pada Windows, dan jalankan arahan berikut untuk mengaktifkan fungsi WSL dan Virtual Machine:
+    Buka *PowerShell* sebagai Administrator pada Windows, dan laksanakan arahan berikut untuk mengaktifkan fungsi WSL dan Virtual Machine:
     ```
     dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
     dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
     ```
+    *Boleh juga diset melalui 'Windows Features' -> Turn Windows features on or off.* 
     *Sila mulakan semula (restart) laptop anda selepas proses ini selesai.*
 
 2.  **Pasang Ubuntu 24.04 LTS Menggunakan Terminal:**
