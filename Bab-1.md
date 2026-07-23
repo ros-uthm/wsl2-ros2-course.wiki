@@ -31,7 +31,7 @@ Bagi mengelakkan kekangan kaedah *dual-boot* yang rumit, kita menggunakan **WSL2
 
 -   **Akses Pantas:** Anda boleh mengekalkan persekitaran kerja Windows tetapi masih mempunyai akses penuh terminal Linux berprestasi tinggi.
 
--   **Sistem Grafik WSLg:** Versi WSL2 terkini menyertakan **WSLg** (Windows Subsystem for Linux GUI). Ciri ini membolehkan paparan aplikasi X-Server/grafik Linux dipaparkan terus ke desktop Windows secara automatik tanpa memerlukan perisian pihak ketiga. Ini penting untuk memaparkan alat robotik 3D seperti RVIZ2 (untuk melihat data robot secara grafik) dan Gazebo.
+-   **Sistem Grafik WSLg:** Versi WSL2 terkini menyertakan **WSLg** (Windows Subsystem for Linux GUI). Ciri ini membolehkan paparan aplikasi X-Server/grafik Linux dipaparkan terus ke desktop Windows secara automatik tanpa memerlukan perisian pihak ketiga. Ini penting untuk memaparkan alat robotik 3D seperti RVIZ2 (untuk melihat data robot secara visual) dan Gazebo.
 
 ### B. Semakan Grafik & ROS2 di Terminal WSL2
 
@@ -142,7 +142,7 @@ Jika output memaparkan `ROS_DISTRO=jazzy` dan `ROS_VERSION=2`, bermakna laptop a
 1.3 Struktur Ruang Kerja (Workspace) & Kompilasi
 ------------------------------------------------
 
-Aplikasi robotik di dalam ROS2 dibina dan diuruskan di dalam sebuah direktori khas yang dipanggil **Workspace** (Ruang Kerja).
+Aplikasi robotik dalam ROS2 dibina dan diuruskan dalam sebuah direktori khas yang dipanggil **Workspace** (Ruang Kerja).
 
 ### A. Anatomi Fail Sistem ROS2 Workspace
 
@@ -235,7 +235,7 @@ Buka terminal baharu dan gunakan arahan CLI ini untuk memantau sistem:
     ```
     ros2 topic echo /turtle1/cmd_vel
     ```
-    *(Tekan anak panah pada terminal kawalan penyu untuk melihat perubahan data koordinat `x`, `y`, `z` yang dipaparkan)*.
+    *(Tekan anak panah pada terminal kawalan penyu untuk melihat perubahan data koordinat `x`, `y`, dan `z` yang dipaparkan)*.
 
 4.  **Melihat Info Terperinci Node:**
     ```
@@ -247,89 +247,25 @@ Buka terminal baharu dan gunakan arahan CLI ini untuk memantau sistem:
 1.5 Integrasi Visual Studio Code (VSCode) sebagai IDE
 ------------------------------------
 
-Untuk memudahkan proses penulisan kod URDF, Xacro, dan skrip ROS2, kita akan menggunakan VSCode yang disambungkan terus ke dalam sistem WSL2 Windows 11 anda. Ini membolehkan anda menulis kod menggunakan antaramuka Windows yang mesra pengguna, manakala fail kod tersebut disimpan dan dikompilasi terus di dalam Linux Ubuntu.
+Untuk memudahkan proses penulisan kod URDF, Xacro, dan skrip ROS2, kita akan menggunakan VSCode yang disambungkan terus ke sistem WSL2 pada Windows 11 anda. Fail kod akan disimpan dan dikompilasi terus di dalam Linux Ubuntu.
 
-#### Langkah 1: Pasang VSCode pada Windows 11
+**Langkah 1: Pasang VSCode pada Windows 11** Muat turun dan pasang VSCode untuk Windows melalui laman rasmi *code.visualstudio.com*. Semasa pemasangan, pastikan anda menanda pilihan **"Add to PATH"** supaya VSCode boleh dipanggil terus dari terminal Linux.
 
-1.  Muat turun dan pasang **VSCode** versi Windows melalui laman rasmi [code.visualstudio.com](https://code.visualstudio.com/).
+**Langkah 2: Pasang Extension "WSL" di VSCode** Buka VSCode → klik ikon Extensions (Ctrl + Shift + X) → cari **WSL (Microsoft)** → klik *Install*. Extension ini membolehkan VSCode Windows mengakses sistem fail Ubuntu dalam WSL2.
 
-2.  Semasa proses pemasangan, pastikan anda menanda (*tick*) pilihan **"Add to PATH"** supaya VSCode boleh dipanggil terus dari terminal Linux.
+**Langkah 3: Membuka Workspace dari Terminal Ubuntu** Masuk ke folder workspace ROS2 anda:
 
-#### Langkah 2: Pasang Extension "WSL" di VSCode
+```bash
+cd ~/ros2_ws
+code .
+```
 
-1.  Buka aplikasi VSCode di Windows anda.
+VSCode akan terbuka dengan status **WSL: Ubuntu-24.04** di bahagian bawah kiri.
 
-2.  Klik pada ikon **Extensions** di panel sebelah kiri (atau tekan `Ctrl + Shift + X`).
+**Langkah 4: Pasang Extension Robotics Developer Environment** Daripada memasang banyak extension secara berasingan, gunakan extension tunggal **Robotics Developer Environment by Ranch Hand Robotics LLC**.
 
-3.  Cari extension bernama **"WSL"** (diterbitkan oleh Microsoft) dan klik **Install**.
+-   Extension ini menyediakan sokongan menyeluruh untuk ROS2 (autocompletion, syntax highlighting, URDF/Xacro support, CMake integration, Colcon build tasks).
 
-    > 💡 *Extension ini adalah jambatan utama yang membolehkan VSCode Windows mengakses sistem fail Ubuntu di dalam WSL2 secara lancar.*
+-   Pastikan anda memasangnya di bawah bahagian *Install in WSL: Ubuntu-24.04*.
 
-#### Langkah 3: Membuka Ruang Kerja (Workspace) dari Terminal Ubuntu
-
-1.  Buka terminal WSL2 Ubuntu anda.
-
-2.  Masuk ke dalam folder workspace ROS2 yang telah dicipta dalam Bab 1.3:
-
-    ```
-    cd ~/ros2_ws
-    ```
-
-3.  Lancarkan VSCode terus dari terminal Linux dengan menaip arahan ini:
-    ```
-    code .
-    ```
-
-4.  **Hasil Jangkaan:** Aplikasi VSCode Windows akan terbuka secara automatik. Perhatikan pada bucu bawah sebelah kiri fail VSCode anda---terdapat bar kecil berwarna biru/hijau yang tertulis **"WSL: Ubuntu-24.04"**, menandakan VSCode anda kini sedang beroperasi di dalam persekitaran Linux!
-
-#### Langkah 4: Konfigurasi VSCode Extensions Khusus untuk ROS2 Developer
-
-Setelah VSCode anda terhubung ke persekitaran `WSL: Ubuntu-24.04`, anda perlu memasang beberapa *extensions* penting. Buka bahagian **Extensions** (`Ctrl + Shift + X`) dan pastikan anda memasangnya di bawah bahagian **"Install in WSL: Ubuntu-24.04"**.
-
-#### 1\. ROS2 (oleh *Toby* atau *Common Robotics Tools*)
-
--   **Fungsi:** Ini adalah pengganti utama kepada extension Microsoft lama yang telah ditamatkan. Ia direka khusus untuk menyokong ekosistem ROS2 moden. Extension ini membantu mengesan distro aktif (ROS2 Jazzy), menguruskan *autocompletion* untuk arahan CLI ROS2, memberikan sokongan untuk fail *launch* Python, serta memudahkan proses memantau topik secara terus dalam IDE.
-
--   **Cara Tetapan:** Cari `ROS2` pada ruangan carian dan pilih extension yang mempunyai penilaian komuniti terbaik untuk ROS2, kemudian klik **Install**.
-
-#### 2\. C/C++ (oleh Microsoft) & Pylance (oleh Microsoft)
-
--   **Fungsi:** ROS2 menyokong sepenuhnya penulisan kod berasaskan C++ (`rclcpp`) dan Python (`rclpy`). Dua *extension* ini menyediakan fungsi *Auto-Completion*, *Code Navigation* (Go to Definition), dan semakan ralat taip (*syntax checking*) semasa anda menulis skrip *nodes*.
-
--   **Cara Tetapan:** Cari `C/C++` dan `Pylance` kemudian klik **Install**.
-
-#### 3\. XML (oleh Red Hat) & URDF (oleh smilerobotics)
-
--   **Fungsi:** Fail pemodelan robot seperti URDF dan Xacro ditulis berasaskan format XML[cite: 1, 2].
-
-    -   **XML (Red Hat):** Membantu menyusun kod XML secara kemas (*formatting*) serta menandakan tag XML yang rosak atau belum ditutup.
-
-    -   **URDF:** Memberikan sokongan khas *syntax highlighting* (pewarnaan kod) untuk tag khusus robotik seperti `<link>`, `<joint>`, `<visual>`, dan `<collision>`.
-
--   **Konfigurasi Tambahan (Penting untuk Xacro):**
-
-    Secara lalai, VSCode tidak mengenali fail `.xacro` sebagai fail XML. Untuk membetulkannya:
-
-    1.  Buka *Settings* (`Ctrl + ,`).
-
-    2.  Cari **"Files: Associations"**.
-
-    3.  Klik **Add Item**.
-
-    4.  Masukkan **Item**: `*.xacro` dan **Value**: `xml`. Fail Xacro anda kini akan diwarnakan dengan betul secara automatik!
-
-#### 4\. CMake Tools (oleh Microsoft) & Colcon Tasks (oleh *bradanlane*)
-
--   **Fungsi:**
-
-    -   **CMake Tools:** Membantu VSCode memahami *dependencies* pakej robotik berasaskan C++ yang menggunakan sistem pembinaan `CMakeLists.txt`.
-
-    -   **Colcon Tasks:** Membolehkan anda menjalankan proses kompilasi `colcon build` terus daripada *Task Runner* VSCode tanpa perlu menaipnya secara manual di terminal setiap masa.
-
-### 🛠️ Tip Penggunaan Terminal ROS2 di Dalam VSCode
-
-Daripada menggunakan terminal Ubuntu luaran yang berasingan, anda boleh menggunakan terminal bersepadu di dalam VSCode:
-
-1.  Tekan `Ctrl + `` (butang *backtick* di bawah *Esc*) untuk membuka terminal terbina dalam VSCode.
-
-2.  Terminal ini secara automatik berada dalam persekitaran Linux WSL2 anda, membolehkan anda terus menaip arahan seperti `colcon build` atau `ros2 run` sambil melihat kod anda pada skrin yang sama!
+💡 **Tip:** Gunakan terminal terbina dalam VSCode (Ctrl +) untuk terus menjalankan arahan seperti`colcon build`atau`ros2 run` tanpa perlu membuka terminal Ubuntu luaran.
