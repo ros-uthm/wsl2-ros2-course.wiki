@@ -268,4 +268,4 @@ VSCode akan terbuka dengan status **WSL: Ubuntu-24.04** di bahagian bawah kiri.
 
 -   Pastikan anda memasangnya di bawah bahagian *Install in WSL: Ubuntu-24.04*.
 
-💡 **Tip:** Gunakan terminal terbina dalam VSCode (Ctrl +) untuk terus menjalankan arahan seperti`colcon build`atau`ros2 run` tanpa perlu membuka terminal Ubuntu luaran.
+💡 **Tip:** Gunakan terminal terbina dalam VSCode (Ctrl +) untuk terus menjalankan arahan seperti`colcon build`atau`ros2 run` tanpa perlu menggunakan terminal WSL2 Ubuntu.
