@@ -142,6 +142,7 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
 Sebelum melancarkan visualisasi, pastikan alat sokongan URDF dan emulator *joint* dipasang pada Ubuntu 24.04 anda:
 
 ```
+cd
 sudo apt update
 sudo apt install ros-jazzy-joint-state-publisher-gui ros-jazzy-xacro ros-jazzy-urdf-tutorial -y
 ```
@@ -151,8 +152,9 @@ sudo apt install ros-jazzy-joint-state-publisher-gui ros-jazzy-xacro ros-jazzy-u
 Jalankan fail *launch* standard untuk memapar fail Xacro terus ke dalam persekitaran RVIZ2:
 
 ```
-ros2 launch urdf_tutorial display.launch.py model:=robot.urdf.xacro
+ros2 launch urdf_tutorial display.launch.py model:=/home/xxxx/ros2_ws/src/my_robot_description/urdf/robot.urdf.xacro
 ```
+> Tukarkan 'xxxx' dengan nama pengguna
 
 ### Langkah 5: Konfigurasi Grafik RVIZ2 Secara Manual
 
