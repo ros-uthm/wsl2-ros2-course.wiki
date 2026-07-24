@@ -96,8 +96,9 @@ Sekiranya terdapat ralat salah jajaran (*misalignment*), kedudukan penderia Lida
 Jalankan fail *launch* semula untuk melihat perubahan model robot yang dilengkapi penderia:
 
 ```
-ros2 launch urdf_tutorial display.launch.py model:=robot.urdf.xacro
+ros2 launch urdf_tutorial display.launch.py model:=/home/xxxx/ros2_ws/src/my_robot_description/urdf/robot.urdf.xacro
 ```
+> Tukarkan 'xxxx' dengan nama pengguna
 
 *Di dalam RVIZ2, anda akan melihat komponen baharu: silinder merah (Lidar) di bahagian atas dan kotak hitam kecil (Kamera) di hadapan robot.*
 
