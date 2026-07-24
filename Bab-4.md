@@ -1,6 +1,6 @@
 Simulasi Fizik dalam Dunia Gazebo
 ===========================================
-**Objektif:** Memahami perbezaan antara RVIZ2 dan Gazebo, mengintegrasikan plugin kawalan *Differential Drive*, memandu robot secara manual menggunakan papan kekunci, dan memapar maklum balas data Lidar virtual.
+**Objektif:** Memahami perbezaan antara RVIZ2 dan Gazebo, mengintegrasikan plugin kawalan *Differential Drive*, memandu robot secara manual menggunakan papan kekunci, dan memaparkan data Lidar.
 
 4.1 Pengenalan Simulator Gazebo: RVIZ2 vs Gazebo
 ------------------------------------------------
