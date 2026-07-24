@@ -142,7 +142,6 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
 Sebelum melancarkan visualisasi, pastikan alat sokongan URDF dan emulator *joint* dipasang pada Ubuntu 24.04 anda:
 
 ```
-cd
 sudo apt update
 sudo apt install ros-jazzy-joint-state-publisher-gui ros-jazzy-xacro ros-jazzy-urdf-tutorial -y
 ```
