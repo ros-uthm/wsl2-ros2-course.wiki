@@ -91,7 +91,7 @@ ros2 launch ros_gz_sim gz_sim.launch.py gz_args:='-r empty.sdf'
 
 *(Nota: Parameter `-r` memastikan simulasi terus berjalan (play) secara automatik).*
 
-3.  Buka terminal baharu dan masukkan (*spawn*) model robot anda menggunakan düğum (*node*) **`ros_gz_sim create`**:
+3.  Buka terminal baharu dan masukkan (*spawn*) model robot anda menggunakan nod (*node*) **`ros_gz_sim create`**:
 
 ```bash
 ros2 run ros_gz_sim create -topic robot_description -name my_robot
