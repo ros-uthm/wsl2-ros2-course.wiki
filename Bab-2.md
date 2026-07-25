@@ -8,7 +8,7 @@ Pemodelan Robot Visual (URDF & Xacro)
 
 ### A. Komponen Utama URDF
 
-**URDF (Unified Robot Description Format)** menggunakan struktur pokok (*tree structure*) berasaskan fail XML. Dua komponen asasnya adalah:
+**[URDF](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/URDF-Main.html) (Unified Robot Description Format)** menggunakan struktur pokok (*tree structure*) berasaskan fail [XML](https://wiki.ros.org/urdf/XML). Dua komponen asasnya adalah:
 
 -   **Links**: Mewakili struktur tegar robot (chassis, roda, penderia).
 
@@ -20,14 +20,14 @@ Pemodelan Robot Visual (URDF & Xacro)
 
 1.  Menggunakan **Properties**: Berfungsi seperti pemboleh ubah untuk menyimpan dimensi (panjang, lebar, jejari roda) supaya jika ada perubahan, kita hanya perlu menukar nilai pada satu tempat sahaja.
 
-2.  Menggunakan **Macros**: Berfungsi seperti fungsi (*functions*) untuk membina kod berulang (contoh: kod membina roda kiri dan kanan secara automatik melalui parameter input).
+2.  Menggunakan **Macros**: Berperanan sebagai fungsi (*functions*) untuk membina kod berulang (contoh: kod membina roda kiri dan kanan secara automatik melalui parameter input).
 
 2.2 Langkah Amali Pembangunan Model Robot 2WD
 ---------------------------------------------
 
 ### Langkah 1: Cipta Pakej ROS2 Description
 
-Buka terminal WSL2 anda, masuk ke dalam folder ruang kerja (*workspace*), dan cipta pakej baharu khusus untuk menyimpan model robot:
+Buka terminal WSL2 anda, masuk ke folder ruang kerja (*workspace*), dan cipta pakej baharu khusus untuk menyimpan model robot:
 
 ```
 cd ~/ros2_ws/src
