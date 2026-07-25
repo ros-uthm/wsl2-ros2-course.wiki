@@ -46,7 +46,7 @@ Masukkan tag konfigurasi palam masuk Gazebo ini sebelum tag penutup `</robot>`. 
 ```xml
 <gazebo>
     <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
-        <!-- Roda Maklumat -->
+        <!-- Roda -->
         <left_joint>left_wheel_joint</left_joint>
         <right_joint>right_wheel_joint</right_joint>
         <wheel_separation>0.34</wheel_separation>
