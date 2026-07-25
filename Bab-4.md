@@ -10,7 +10,7 @@ Sebelum memulakan amali simulasi, pembangun ROS2 perlu memahami perbezaan fungsi
 | Aspek             | RVIZ2 (Alat Visualisasi Data)                                                                 | Gazebo (Simulator Dunia Fizik Nyata)                                                                 |
 |-------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | Fungsi Utama      | Memaparkan data yang dilihat dan difahami oleh robot (peta, laser scan, imej kamera).         | Mensimulasikan dunia nyata virtual termasuk impak graviti, geseran permukaan, dan pelanggaran objek. |
-| Interaksi Fizik   | Tiada pengiraan fizik. Robot tidak akan jatuh jika diletakkan di awang-awangan.               | Mempunyai enjin fizik (seperti ODE). Robot boleh terbalik, menggelongsor, atau melanggar dinding.    |
+| Interaksi Fizik   | Tiada pengiraan fizik. Robot tidak akan jatuh jika diletakkan di awang-awangan.               | Mempunyai enjin fizik (seperti DART (Dynamic Animation and Robotics Toolkit)). Robot boleh terbalik, menggelongsor, atau melanggar dinding.    |
 | Penggunaan        | Digunakan untuk memeriksa sama ada algoritma navigasi atau sensor berfungsi dengan betul.     | Digunakan untuk menguji tindak balas robot dalam persekitaran maya sebelum turun ke perkakasan sebenar. |
 
 
