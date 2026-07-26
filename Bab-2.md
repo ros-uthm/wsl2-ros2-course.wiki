@@ -84,6 +84,12 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
                 <color rgba="0.2 0.2 1.0 1.0"/>
             </material>
         </visual>
+        <collision>
+            <origin xyz="${chassis_length/2} 0 ${chassis_height/2}" rpy="0 0 0"/>
+            <geometry>
+                <box size="${chassis_length} ${chassis_width} ${chassis_height}"/>
+            </geometry>
+        </collision>
     </link>
 
     <!-- 4. MAKRO UNTUK PEMBINAAN RODA (RODA KIRI & KANAN) -->
@@ -104,6 +110,11 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
                     <color rgba="0.0 0.0 0.0 1.0"/>
                 </material>
             </visual>
+            <collision>
+                <geometry>
+                    <cylinder radius="${wheel_radius}" length="${wheel_length}"/>
+                </geometry>
+            </collision>
         </link>
     </xacro:macro>
 
@@ -115,7 +126,8 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
     <joint name="caster_wheel_joint" type="fixed">
         <parent link="chassis"/>
         <child link="caster_wheel"/>
-        <origin xyz="0.3 0 0" rpy="0 0 0"/>
+        <!-- Pelarasan z = -0.05 supaya bahagian bawah roda caster menyentuh lantai (z = -0.1 m) -->
+        <origin xyz="0.3 0 -0.05" rpy="0 0 0"/>
     </joint>
 
     <link name="caster_wheel">
@@ -127,6 +139,11 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
                 <color rgba="0.5 0.5 0.5 1.0"/>
             </material>
         </visual>
+        <collision>
+            <geometry>
+                <sphere radius="${wheel_radius - wheel_offset_z}"/>
+            </geometry>
+        </collision>
     </link>
 
 </robot>
