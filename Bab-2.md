@@ -189,5 +189,3 @@ Apabila tetingkap RVIZ2 berwarna kelabu gelap muncul di skrin Windows anda (mene
 2.  Gerakkan bar gelongsor tersebut menggunakan tetikus anda.
 
 3.  **Hasil Jangkaan**: Roda kiri dan kanan pada model 3D di RVIZ2 akan berpusing mengikut interaksi gelongsor anda secara masa nyata, membuktikan sambungan koordinat kinematik `continuous_joint` ditulis dengan betul.
-
-🍱 **Slot Tamat:** Sila matikan terminal RVIZ2 dengan menekan `Ctrl+C`.
