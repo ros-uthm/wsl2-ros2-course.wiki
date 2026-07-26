@@ -38,7 +38,7 @@ cd ~/ros2_ws/src/my_robot_description/urdf/
 Masukkan kod XML berikut ke dalam fail `robot.urdf.xacro` sebelum tag penutup `</robot>`:
 
 ```xml
-    <!-- PENGISYTISYHARAN DIMENSI LIDAR -->
+    <!-- PEMBOLEHUBAH DIMENSI LIDAR -->
     <xacro:property name="lidar_radius" value="0.05" />
     <xacro:property name="lidar_height" value="0.04" />
 
