@@ -55,7 +55,7 @@ Salin dan tampal kod lengkap pemodelan robot 2WD di bawah:
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robot_2wd">
 
-    <!-- 1. PENGISYTISHARAN PEMBOLEH UBAH (PROPERTIES) -->
+    <!-- 1. PEMBOLEH UBAH (PROPERTIES) -->
     <xacro:property name="chassis_length" value="0.4" />
     <xacro:property name="chassis_width" value="0.3" />
     <xacro:property name="chassis_height" value="0.15" />
