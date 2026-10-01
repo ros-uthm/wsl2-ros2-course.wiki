@@ -241,4 +241,4 @@ Sekarang robot anda sedia untuk bergerak sendiri secara autonomi:
 
 -   Jika anda menambah objek halangan baharu secara mengejut di dalam dunia Gazebo, *Local Costmap* akan mengesannya dan *Controller* robot akan melencongkan kendalian motor untuk memintas halangan dengan selamat! 🛑🚗
 
-🏆 **Tamat Kursus:** Tahniah! Anda telah berjaya menyusun keseluruhan modul kursus daripada asas reka bentuk robot 2WD, simulasi Gazebo Harmonic, pemetaan SLAM, hinggalah kepada konfigurasi parameter dan navigasi autonomi pintar menggunakan Nav2 Stack dalam ROS 2 Jazzy.
+🏆 **Tamat Kursus:** Tahniah! Anda telah berjaya mengikuti keseluruhan modul kursus daripada asas reka bentuk robot 2WD, simulasi Gazebo Harmonic, pemetaan SLAM, hinggalah kepada konfigurasi parameter dan navigasi autonomi pintar menggunakan Nav2 Stack dalam ROS 2 Jazzy.
